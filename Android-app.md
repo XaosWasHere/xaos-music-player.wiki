@@ -36,6 +36,18 @@ Swipe up from the mini player. The screen has the cover, lyrics, shuffle, repeat
 
 **SALVA COME PRESET** saves the colors you are using under a name; saving with a name that already exists updates that preset. Tap a preset to apply it; the pencil renames it and the bin deletes it. Presets are shared with the PC when you sync.
 
+## Home screen widget
+
+A square 2x2 widget in the Nothing OS style. Add it from the home screen: press and hold, **Widgets**, **Xaos**.
+
+- The first page is the cover of the song playing. Tap it to play or pause; the accent dot at the top right is there while the music plays.
+- Scroll down for the lyrics in sync: the current line in the middle, the previous and next ones around it. Long lines get smaller instead of being cut.
+- If the song has no synced lyrics, the widget has only the cover and does not scroll.
+- Colors and fonts follow the app: light, dark or custom theme, and the Nothing OS fonts on Nothing phones.
+- With nothing playing it shows **TOCCA PER APRIRE** (tap to open).
+
+The lyrics page needs Android 12 or later; on older phones the widget shows the cover only.
+
 ## Listening history
 
 A play is counted after 30 seconds, or at the end for shorter songs. The history keeps the last 8000 plays and feeds the recaps and the automatic playlists. It is shared with the desktop app when you sync.

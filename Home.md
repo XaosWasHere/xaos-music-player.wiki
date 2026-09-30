@@ -25,6 +25,6 @@ The latest installer and APK are on the [releases page](https://github.com/XaosW
 | Plays | FLAC, MP3, M4A, OGG, OPUS, WAV and more (VLC) | Everything Android plays (Media3) |
 | Library | Folders you choose | The phone's music |
 | Favorites, playlists, history | Yes, synced | Yes, synced |
-| Lyrics | Panel, editor, LRCLIB search, automatic after downloads | Synced lyrics on the player |
+| Lyrics | Panel, editor, LRCLIB search, automatic after downloads | Synced lyrics on the player and in the widget |
 | Theme | Light, dark or custom, presets synced | Light, dark or custom, presets synced |
 | Downloads | yt-dlp, included | yt-dlp, included |
