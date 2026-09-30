@@ -1,6 +1,6 @@
 # Xaos Music Player
 
-Xaos is a music player for Android and Windows, designed after Nothing OS. The phone plays your local music; the PC is where the library lives, and sends it to the phone over USB. Favorites, playlists, listening history and the custom theme stay in sync between the two.
+Xaos is a music player for Android and Windows, designed after Nothing OS. The phone plays your local music; the PC is where the library lives, and sends it to the phone over USB. Favorites, playlists, listening history and theme presets stay in sync between the two.
 
 The app's interface is in Italian. This wiki is in English and quotes buttons and menus as they appear in the app, for example **IMPOSTAZIONI** (Settings).
 
@@ -26,5 +26,5 @@ The latest installer and APK are on the [releases page](https://github.com/XaosW
 | Library | Folders you choose | The phone's music |
 | Favorites, playlists, history | Yes, synced | Yes, synced |
 | Lyrics | Panel, editor, LRCLIB search, automatic after downloads | Synced lyrics on the player |
-| Theme | Light, dark or custom, synced | Light, dark or custom, synced |
+| Theme | Light, dark or custom, presets synced | Light, dark or custom, presets synced |
 | Downloads | yt-dlp, included | yt-dlp, included |

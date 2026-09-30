@@ -12,7 +12,7 @@ Type in the search box and press **CERCA IN RETE** (search online). Results come
 YouTube often changes, and an old yt-dlp gets "403 Forbidden".
 
 - The desktop app keeps its own copy of yt-dlp in `%USERPROFILE%\.xaos\tools`, checks for updates once a day and, after a 403, updates and retries by itself. ffmpeg and Deno (the JavaScript engine yt-dlp needs for YouTube) come with the installer.
-- The Android app updates its yt-dlp and tries other YouTube clients when a download is refused. The LIBRERIA menu also has **AGGIORNA MOTORE DOWNLOAD** (update the download engine).
+- The Android app updates its yt-dlp and tries other YouTube clients when a download is refused. **IMPOSTAZIONI** (the gear at the top right) also has **AGGIORNA MOTORE DOWNLOAD** (update the download engine).
 
 ## Lyrics
 

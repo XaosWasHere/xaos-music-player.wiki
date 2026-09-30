@@ -5,9 +5,16 @@
 | Tab | What it does |
 |---|---|
 | HOME | Recently played albums, the monthly recap, most played and songs to rediscover, and a yearly recap you can share as an image. |
-| LIBRERIA (library) | Songs, albums and artists. The menu has favorites, equalizer, sleep timer, rescan, light or dark theme, **PERSONALIZZA TEMA** (custom theme) and the download engine update. |
+| LIBRERIA (library) | Songs, albums and artists. |
 | PLAYLIST | A grid like the albums, favorites first. Press and hold a playlist to delete it. |
 | CERCA (search) | Your library, and YouTube for downloads. |
+
+Every section has a gear at the top right that opens **IMPOSTAZIONI** (settings):
+
+- **ASPETTO** (appearance): dark theme on or off, **PERSONALIZZA TEMA** (custom theme);
+- **RIPRODUZIONE** (playback): equalizer, sleep timer (with the time left when it is running);
+- **LIBRERIA** (library): rescan, **AGGIORNA MOTORE DOWNLOAD** (update the download engine);
+- **INFO**: the app version and a link to this project.
 
 ## Albums and playlists
 
@@ -25,7 +32,9 @@ Swipe up from the mini player. The screen has the cover, lyrics, shuffle, repeat
 
 ## Custom theme
 
-**LIBRERIA > menu > PERSONALIZZA TEMA** opens the same theme editor as the desktop app: background (plain or gradient), panels, text and accent colors, and the background dots on or off. Changes show up while you pick. The theme is shared with the PC when you sync.
+**IMPOSTAZIONI > PERSONALIZZA TEMA** opens the same theme editor as the desktop app: background (plain or gradient), panels, text and accent colors, and the background dots on or off. Changes show up while you pick.
+
+**SALVA COME PRESET** saves the colors you are using under a name; saving with a name that already exists updates that preset. Tap a preset to apply it; the pencil renames it and the bin deletes it. Presets are shared with the PC when you sync.
 
 ## Listening history
 

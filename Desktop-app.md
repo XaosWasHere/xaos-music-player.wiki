@@ -23,7 +23,7 @@ Right click a song, or use the three dots, for: favorite, add to playlist, **VAI
 
 - **Player bar**: heart, transport, seek bar, volume (the mouse wheel over it changes the volume), lyrics, mini player, full screen.
 - **Full screen**: large cover, up next, lyrics. Three backgrounds: dot grid, waveform (the whole song as dots; click to seek) and blurred artwork. "IN RIPRODUZIONE DA" (playing from) at the top takes you back to the album or playlist. Keys: F11 opens it from the main window; F11 or Esc closes it, Space plays or pauses, arrows skip 10 seconds.
-- **Mini player**: a small card that stays on top of other windows, with the cover or the lyrics (current line in the middle, the previous and next ones around it; long lines get smaller instead of being cut). Hover it for the volume bar and the buttons; the mouse wheel anywhere on the card changes the volume. Shuffle and favorite sit next to the transport buttons. Drag it anywhere; double click it, or use the button on the cover, to bring Xaos back.
+- **Mini player**: a small card with a soft shadow that stays on top of other windows, with the cover or the lyrics (current line in the middle, the previous and next ones around it; long lines get smaller instead of being cut). Hover it for the volume bar and the buttons; the mouse wheel anywhere on the card changes the volume. Shuffle and favorite sit next to the transport buttons. Drag it anywhere; double click it, or use the button on the cover, to bring Xaos back.
 - **Minimise to mini player**: in **IMPOSTAZIONI > FINESTRA** (window) you can choose what minimising does: hide Xaos in the taskbar as usual, or turn it into the mini player.
 - **Windows controls**: previous, play and next under the taskbar thumbnail, the Windows media flyout, and the keyboard media keys.
 
@@ -37,7 +37,9 @@ Right click a song, or use the three dots, for: favorite, add to playlist, **VAI
 - **ACCENTO** (accent): play button, accent dots, selections;
 - **PALLINI DI SFONDO**: the dot grid behind the screens, on or off.
 
-The color picker applies every change live. Colors left on default follow the light or dark theme. The custom theme is shared with the phone when you sync.
+The color picker applies every change live. Colors left on default follow the light or dark theme.
+
+Under **PRESET**, **SALVA COME PRESET** saves the colors you are using under a name; saving with a name that already exists updates that preset. Click a preset to apply it; the pencil renames it and the bin deletes it. Presets are shared with the phone when you sync; the theme in use is copied only when you ask, from the TELEFONO screen (see [Syncing with the phone](Syncing-with-the-phone)).
 
 ## Lyrics
 

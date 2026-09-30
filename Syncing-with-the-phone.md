@@ -40,9 +40,12 @@ Exchanged both ways at every connection, and with the **SINCRONIZZA ORA** button
 
 The app on the phone must be 1.3.0 or later; if it is older, the TELEFONO screen offers the update.
 
-## Custom theme
+## Themes
 
-The custom theme travels with favorites and playlists. A theme changed on one side since the last sync goes to the other; if both changed it, the phone wins. The first time, a theme set on only one side goes to the other one. The phone needs Xaos 1.5.0 or later for this.
+- **Presets** travel with favorites and playlists, both ways. A preset added, renamed or deleted on one side changes on the other too; if the same preset changed on both sides, the phone wins.
+- **The theme in use** stays on each device. The **TEMA** card on the TELEFONO screen shows a preview of both, and copies one onto the other: **PC > TELEFONO** or **TELEFONO > PC**. The phone's preview appears after the first exchange.
+
+The phone needs Xaos 1.5.1 or later for presets and for copying the theme.
 
 ## App install and update
 
