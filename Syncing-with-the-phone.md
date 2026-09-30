@@ -40,6 +40,10 @@ Exchanged both ways at every connection, and with the **SINCRONIZZA ORA** button
 
 The app on the phone must be 1.3.0 or later; if it is older, the TELEFONO screen offers the update.
 
+## Custom theme
+
+The custom theme travels with favorites and playlists. A theme changed on one side since the last sync goes to the other; if both changed it, the phone wins. The first time, a theme set on only one side goes to the other one. The phone needs Xaos 1.5.0 or later for this.
+
 ## App install and update
 
 The desktop app carries the Android app. When the phone does not have Xaos, or has an older version, the TELEFONO screen offers to install or update it (**INSTALLA XAOS** or **AGGIORNA XAOS**), after asking. Updating keeps the phone's data.

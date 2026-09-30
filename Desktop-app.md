@@ -5,13 +5,13 @@
 | Section | What it does |
 |---|---|
 | ALBUM | All albums as a grid. Albums are grouped by name. |
-| BRANI (songs) | Every song, with shuffle. |
+| BRANI (songs) | Every song, with shuffle. Click a column header to sort by title, artist, album or duration; click it again to reverse the order. |
 | ARTISTI (artists) | Artists and their albums. |
 | PREFERITI (favorites) | Songs with the heart, newest first. |
 | PLAYLIST | Your playlists, with cover and description. |
 | ASCOLTI (listening) | Stats for this month, this year or all time: plays, minutes, top songs, artists, albums and genres. |
 | TELEFONO (phone) | Sync, import, lyrics and app install. See [Syncing with the phone](Syncing-with-the-phone). |
-| IMPOSTAZIONI (settings) | Library folders, duplicates, downloads, full screen, appearance, audio output, equalizer, phone. |
+| IMPOSTAZIONI (settings) | Library folders, duplicates, downloads, full screen, appearance and custom theme, window, audio output, equalizer, phone. |
 
 Click the **XAOS** logo to open this project on GitHub. When its dot pulses, a newer release is out and the click opens it.
 
@@ -22,9 +22,22 @@ Right click a song, or use the three dots, for: favorite, add to playlist, **VAI
 ## Player
 
 - **Player bar**: heart, transport, seek bar, volume (the mouse wheel over it changes the volume), lyrics, mini player, full screen.
-- **Full screen**: large cover, up next, lyrics. Three backgrounds: dot grid, waveform (the whole song as dots; click to seek) and blurred artwork. "IN RIPRODUZIONE DA" (playing from) at the top takes you back to the album or playlist. Keys: Esc closes, Space plays or pauses, arrows skip 10 seconds.
-- **Mini player**: a small card that stays on top of other windows. Drag it anywhere; the button on the cover brings Xaos back.
+- **Full screen**: large cover, up next, lyrics. Three backgrounds: dot grid, waveform (the whole song as dots; click to seek) and blurred artwork. "IN RIPRODUZIONE DA" (playing from) at the top takes you back to the album or playlist. Keys: F11 opens it from the main window; F11 or Esc closes it, Space plays or pauses, arrows skip 10 seconds.
+- **Mini player**: a small card that stays on top of other windows, with the cover or the lyrics (current line in the middle, the previous and next ones around it; long lines get smaller instead of being cut). Hover it for the volume bar and the buttons; the mouse wheel anywhere on the card changes the volume. Shuffle and favorite sit next to the transport buttons. Drag it anywhere; double click it, or use the button on the cover, to bring Xaos back.
+- **Minimise to mini player**: in **IMPOSTAZIONI > FINESTRA** (window) you can choose what minimising does: hide Xaos in the taskbar as usual, or turn it into the mini player.
 - **Windows controls**: previous, play and next under the taskbar thumbnail, the Windows media flyout, and the keyboard media keys.
+
+## Custom theme
+
+**IMPOSTAZIONI > ASPETTO** (appearance) has light and dark theme and **TEMA PERSONALIZZATO** (custom theme). Turn it on and pick the colors you want, starting from the light or dark theme:
+
+- **SFONDO** (background) and **SFUMATURA** (gradient): with a second color the background becomes a diagonal gradient;
+- **PANNELLI** (panels): cards, menus and dialogs;
+- **TESTO** (text): text and icons; the dimmer shades are derived from it;
+- **ACCENTO** (accent): play button, accent dots, selections;
+- **PALLINI DI SFONDO**: the dot grid behind the screens, on or off.
+
+The color picker applies every change live. Colors left on default follow the light or dark theme. The custom theme is shared with the phone when you sync.
 
 ## Lyrics
 

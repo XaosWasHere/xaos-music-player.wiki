@@ -25,6 +25,8 @@ Xaos reads lyrics stored inside the files (in MP3 files, the ID3 USLT frame). Ly
 
 On the desktop, the lyrics editor searches **LRCLIB**, a free lyrics database, and shows synced results first. Pick one, adjust it if needed, save.
 
+Songs downloaded on the desktop get their lyrics by themselves: right after the download Xaos searches LRCLIB and adds the lyrics only when a result has the same duration as the song (within 1.5 seconds), so it is almost surely the same recording. Synced lyrics are preferred. If nothing matches, the song simply has no lyrics, and you can add them from the editor.
+
 If you keep lyrics in `.lrc` files next to the songs, **IMPOSTAZIONI > LIBRERIA > INCORPORA I TESTI** copies them into the files, because the phone only reads lyrics inside files.
 
 To get new lyrics onto the phone, connect it: the TELEFONO screen lists the songs to update.
